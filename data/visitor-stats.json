@@ -1,15 +1,15 @@
 {
   "configured": true,
-  "updatedAt": "2026-11-27T12:26:24.933Z",
-  "totalVisitors": 140,
-  "last30Days": 17,
-  "countryCount": 5,
+  "updatedAt": "2026-12-06T11:58:32.373Z",
+  "totalVisitors": 144,
+  "last30Days": 15,
+  "countryCount": 6,
   "privacyThreshold": 5,
   "countries": [
     {
       "code": "SG",
       "name": "Singapore",
-      "visitors": 125
+      "visitors": 127
     },
     {
       "code": "US",
@@ -19,7 +19,7 @@
     {
       "code": "OTHER",
       "name": "Other locations",
-      "visitors": 6
+      "visitors": 8
     }
   ]
 }
